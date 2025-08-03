@@ -1,0 +1,59 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows
+
+PS C:\Users\rishi\Desktop> ls
+
+
+    Directory: C:\Users\rishi\Desktop
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        16-07-2025     22:20                bhai ka website
+d-----        17-07-2025     21:54                jaja
+d-----        16-07-2025     22:20                jaja1
+d-----        16-07-2025     22:20                java
+d-----        29-07-2025     18:01                java programs practice
+d-----        16-07-2025     22:20                lala
+d-----        16-07-2025     22:20                programs in c
+d-----        16-07-2025     22:20                python
+-a----        02-04-2025     01:17           3951 college.sql
+-a----        17-07-2025     01:17           1118 Lenovo Now Discovery.lnk
+-a----        17-07-2025     12:47           1170 MSI Afterburner.lnk
+-a----        18-07-2025     00:24           1491 Riot Client.lnk
+-a----        16-07-2025     22:59            223 THE FINALS.url
+-a----        17-07-2025     21:38           1627 VALORANT.lnk
+-a----        17-07-2025     21:33            368 VALORANT.url
+-a----        16-07-2025     22:17           1415 Visual Studio Code.lnk
+
+
+PS C:\Users\rishi\Desktop> mkdir github_explain
+
+
+    Directory: C:\Users\rishi\Desktop
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        03-08-2025     17:00                github_explain
+
+
+PS C:\Users\rishi\Desktop> cd github_explain
+PS C:\Users\rishi\Desktop\github_explain> ls
+PS C:\Users\rishi\Desktop\github_explain> git init
+Initialized empty Git repository in C:/Users/rishi/Desktop/github_explain/.git/
+PS C:\Users\rishi\Desktop\github_explain> ls
+PS C:\Users\rishi\Desktop\github_explain> ls -force
+
+
+    Directory: C:\Users\rishi\Desktop\github_explain
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d--h--        03-08-2025     17:01                .git
+
+
+PS C:\Users\rishi\Desktop\github_explain>
