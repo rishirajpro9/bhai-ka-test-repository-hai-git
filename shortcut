@@ -1,0 +1,76 @@
+# PowerShell startup
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+# ℹ️ Suggestion to upgrade PowerShell
+Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows
+
+# ✅ List all files/folders on Desktop
+PS C:\Users\rishi\Desktop> ls
+
+# ✅ Create a new directory for Git project
+PS C:\Users\rishi\Desktop> mkdir github_explain  # 📁 Create project folder
+
+# ✅ Move into the new folder
+PS C:\Users\rishi\Desktop> cd github_explain  # 📂 Enter folder
+
+# ✅ Initialize Git repository
+PS C:\Users\rishi\Desktop\github_explain> git init  # 🧱 Start Git tracking
+
+# 📁 Check if .git folder created
+PS C:\Users\rishi\Desktop\github_explain> ls -force  # 👀 View hidden .git
+
+# 📁 View internal structure of .git
+PS C:\Users\rishi\Desktop\github_explain> ls .git  # ⚙️ Git repo metadata
+
+# ✅ Create a text file only if it doesn't exist
+PS C:\Users\rishi\Desktop\github_explain> if (-not (Test-Path "name.txt")) { New-Item "name.txt" -ItemType File }  # 📝 Create file safely
+
+# ✅ Check Git status
+PS C:\Users\rishi\Desktop\github_explain> git status  # 📌 Shows untracked files
+
+# ⚠️ Git can't commit without username/email
+fatal: unable to auto-detect email address (got 'rishi@RISHI.(none)')
+
+# ✅ Set Git global user details (only once per system)
+PS C:\Users\rishi\Desktop\github_explain> git config --global user.name "Rishi Raj"  # 👤 Set user name
+PS C:\Users\rishi\Desktop\github_explain> git config --global user.email "rishirajpro9@gmail.com"  # 📧 Set email
+
+# ✅ Stage all files
+PS C:\Users\rishi\Desktop\github_explain> git add .  # ➕ Add all to staging
+
+# ✅ Commit with message
+PS C:\Users\rishi\Desktop\github_explain> git commit -m "Initial commit with two files"  # 💾 Save snapshot
+
+# ✅ Check again: working tree clean
+PS C:\Users\rishi\Desktop\github_explain> git status  # 🧹 Nothing left to commit
+
+# ✅ Open file to edit
+PS C:\Users\rishi\Desktop\github_explain> code name.txt  # ✍️ Edit in VS Code
+
+# ✅ Check file content
+PS C:\Users\rishi\Desktop\github_explain> cat name.txt  # 📄 View content
+
+# ✅ Git sees changes in file
+PS C:\Users\rishi\Desktop\github_explain> git status  # 👁 Modified file detected
+
+# ✅ Stage the modified file
+PS C:\Users\rishi\Desktop\github_explain> git add .  # ➕ Stage again
+
+# ✅ Confirm staged
+PS C:\Users\rishi\Desktop\github_explain> git status  # ✅ Ready to commit
+
+# ⚠️ Mistakenly typed restore (meant restore --staged)
+PS C:\Users\rishi\Desktop\github_explain> git restore name.txt  # 🧽 Restored working copy
+
+# ⚠️ Still staged, didn't unstaged
+PS C:\Users\rishi\Desktop\github_explain> git status
+
+# ✅ Restaged just in case
+PS C:\Users\rishi\Desktop\github_explain> git add .  # 🗂️ Ensure staging
+
+# ✅ Final commit after edit
+PS C:\Users\rishi\Desktop\github_explain> git commit -m "saved"  # 💾 Save update
+
+# ✅ Check again, clean tree
+PS C:\Users\rishi\Desktop\github_explain> git status  # 🎉 All clean
